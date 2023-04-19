@@ -38,6 +38,8 @@ Required Inputs:
 Optional Inputs: 
 * `--metric`               [default: FA]
 
+Example usage:
+
 `eharmonize apply-harmonization --incsv enigma_FA_new_spreadsheet.csv --model --log --outdir`
 
 `eharmonize apply-harmonization --incsv enigma_FA_new_spreadsheet.csv --model --log --outdir --metric FA`
@@ -47,3 +49,14 @@ Optional Inputs:
 In Development
 
 # model2csv
+
+Extracts location (gamma_star) and scale (delta_star) parameters from model pickle file and saves them to CSV. 
+
+N.B. Column (ROI/metric) names are not saved in the pickle file. 
+
+* `--model MODEL`
+* `--outcsv OUTCSV`
+
+Example usage:
+
+`model2csv --model harmonized_FA_v0.1.model --outcsv study_LS_parameters.csv`
