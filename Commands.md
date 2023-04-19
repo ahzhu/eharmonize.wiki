@@ -21,6 +21,7 @@ Optional Inputs:
 Example usage:
  
 `eharmonize harmonize-fa --incsv enigma_FA_spreadsheet.csv --outdir /path/to/write/to`
+
 `eharmonize harmonize-fa --incsv enigma_FA_spreadsheet.csv --outdir /path/to/write/to --reference v0.0 --rerun`
 
 ## apply-harmonization
@@ -38,6 +39,7 @@ Optional Inputs:
 * `--metric`               [default: FA]
 
 `eharmonize apply-harmonization --incsv enigma_FA_new_spreadsheet.csv --model --log --outdir`
+
 `eharmonize apply-harmonization --incsv enigma_FA_new_spreadsheet.csv --model --log --outdir --metric FA`
 
 ## harmonize-dti
