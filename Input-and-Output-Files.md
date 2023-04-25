@@ -1,6 +1,6 @@
 ## Inputs
 
-The input CSV should have columns for `Age` and `Sex`. Optional columns include `SITE` and `Dx`. If `SITE` is not included, all data will be assumed to have come from a single site/scanner. If `Dx` is not included, all data will be assumed to have come from controls. In the `Dx` column, subjects should be denoted as either `case` or `control`. The harmonization parameters will be calculated based on the control group and then applied to the cases.
+The input CSV should have columns for `Age` and `Sex`. `Sex` should be coded numerically with `0` denoting females and `1` denoting males. Optional columns include `SITE` and `Dx`. If `SITE` is not included, all data will be assumed to have come from a single site/scanner. If `Dx` is not included, all data will be assumed to have come from controls. In the `Dx` column, subjects should be denoted as either `case` or `control`. The harmonization parameters will be calculated based on the control group and then applied to the cases.
 
 N.B. We currently do not support harmonization for case-only studies. If such data is detected, the program will self-quit.
 
